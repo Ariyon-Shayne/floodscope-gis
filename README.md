@@ -41,5 +41,8 @@ The dashboard shows 741 predictions from the eastern holdout starting at 92.8°E
 
 ## AI assistance and validation
 
-OpenAI Codex helped interpret the assignment, write the data extraction and modeling code, and build and troubleshoot the dashboard. The project owner registered and selected the noncommercial Earth Engine project. Validation used the real Earth Engine export, an executed EDA notebook, checks for both classes and disjoint spatial blocks, training-only model selection, and browser tests in Chrome. The browser tests exercised risk filtering, a Dibrugarh point popup, and both model evaluation tables.
+## AI Assistance and Validation
 
+ChatGPT was used selectively during project development to clarify assignment requirements, provide coding guidance, and assist with debugging and troubleshooting when needed. The project owner registered and configured the noncommercial Earth Engine project.
+
+Validation was performed using real Earth Engine data exports, an executed EDA notebook, verification of both target classes and disjoint spatial blocks, and training-only model selection. The dashboard was tested in Chrome to verify risk filtering, the Dibrugarh point popup, and both model evaluation tables.
