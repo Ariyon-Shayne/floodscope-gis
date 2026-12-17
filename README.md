@@ -43,10 +43,3 @@ The dashboard shows 741 predictions from the eastern holdout starting at 92.8°E
 
 OpenAI Codex helped interpret the assignment, write the data extraction and modeling code, and build and troubleshoot the dashboard. The project owner registered and selected the noncommercial Earth Engine project. Validation used the real Earth Engine export, an executed EDA notebook, checks for both classes and disjoint spatial blocks, training-only model selection, and browser tests in Chrome. The browser tests exercised risk filtering, a Dibrugarh point popup, and both model evaluation tables.
 
-## Loom walkthrough
-
-- **0:00–0:50** Explain the project goal, study event, and data sources.
-- **0:50–1:50** Show the EDA notebook, terrain findings, and geographic holdout with its buffer.
-- **1:50–3:05** Explain both classifiers, training-only model selection, and the holdout recall and precision trade-off.
-- **3:05–4:40** Open the dashboard, filter to High risk, click a point, and show the comparison tab and district match count.
-- **4:40–6:00** Explain limitations, AI assistance, and what you verified. Show the run instructions and repository.
